@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ikero202.github.io/Pique-arena/sitemap.xml
