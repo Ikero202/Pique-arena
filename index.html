@@ -2586,7 +2586,7 @@ const LV=id=>save.lvl[id]||1,MULT=l=>1+.07*(l-1);
 const HPK=.75,DMK=.55,dsS=v=>String(v).replace(/\d{3,}/g,n=>Math.round(n*DMK/5)*5);
 const RM={r:.85,sr:.95,e:1.05,m:1.15,l:1.25,u:1.4},RTXT={r:'-15% de vida y de daño. El más flojo, pero el más fácil de conseguir.',sr:'-5% de vida y de daño.',e:'+5% de vida y de daño.',m:'+15% de vida y de daño.',l:'+25% de vida y de daño.',u:'+40% de vida y de daño. ¡El más fuerte y el más raro: sale 1 vez de cada 1000 cajas!'};
 function toastN(nm,rest,ne,pid){toast(nm+rest);if(ne&&typeof ne==='object')$('#toast').innerHTML=neH(esc(nm),ne,pid)+esc(rest)}
-const APPV=123;let VERNEW=false;
+const APPV=122;let VERNEW=false;
 function verNew(){if(VERNEW)return;VERNEW=true;const d=document.createElement('div');d.id='verBan';d.setAttribute('role','alert');d.innerHTML='<span>⚠️ Tienes una versión antigua del juego. Actualiza la página para poder jugar.</span><button type="button">Actualizar</button>';d.querySelector('button').onclick=()=>location.reload();$('#app').appendChild(d);sfx(440,.12,'square',.05)}
 function verBlock(){const b=$('#verBan');if(b){b.classList.remove('shk');void b.offsetWidth;b.classList.add('shk')}toast('No puedes jugar con una versión antigua: pulsa «Actualizar»');sfx(200,.15,'square',.06)}
 function verOld(e){if(e.verW||!e.nm)return;e.verW=1;toast('⚠️ '+e.nm+' tiene una versión antigua: dile que actualice la página')}
